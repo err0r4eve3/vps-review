@@ -49,3 +49,7 @@ bash tests/test-merge.sh
 ```
 
 两项都需要 bash ≥ 4 和 jq；macOS 自带 bash 3.2 只能跑 `bash -n`。
+
+## 许可证
+
+[MIT](LICENSE)
