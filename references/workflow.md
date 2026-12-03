@@ -350,7 +350,7 @@ bash <(curl --proto '=https' --proto-redir '=https' -fsSL https://IP.Check.Place
 
 ### 8.1 插图
 
-发到 wiki 的插图按 `docs/figure-spec.md` 做：用 `kb-tools/figs/kbfig.py` 写出图脚本，数据从测评 Markdown 读，SVG 明暗两套配色；截图要配 `.dark` 版本。`node kb-tools/build.js --check` 的 `site/figure` 规则会拦下白底图。
+插图用脚本生成：数据从测评 Markdown 读，SVG 出明暗两套配色；截图要配深色版本，发布前检查白底图。
 
 ---
 

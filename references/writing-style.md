@@ -108,7 +108,7 @@
 
 - CPU 用**通俗代号**,别堆完整型号串:Intel 至强写「Xeon Cascadelake」,AMD 写「EPYC Genoa」,别写「Intel Xeon Processor (Cascadelake) 全称」。
 - 跑分用 **GB5 单核/多核分数**(社区基准多为 GB5),标清单核与多核。
-- 磁盘按速率用社区梗:极慢=**石头盘**,极快=**钻石盘**,中间给 MB/s 与 IOPS。
+- 磁盘按速率用社区梗:很慢=**石头盘**,比石头盘还慢=**钻石盘**;其余直接给 MB/s 与 IOPS。
 
 ## 解锁写法
 
